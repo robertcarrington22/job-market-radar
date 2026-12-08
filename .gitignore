@@ -1,0 +1,8 @@
+# scraped caches and outputs (regenerated each run)
+*.json
+*.html
+*.csv
+out/
+preview/
+__pycache__/
+.env
